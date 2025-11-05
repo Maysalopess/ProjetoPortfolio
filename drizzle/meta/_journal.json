@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1762186347356,
+      "tag": "0000_cultured_paibok",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1762186387552,
+      "tag": "0001_plain_doctor_strange",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1762367274128,
+      "tag": "0002_mean_revanche",
+      "breakpoints": true
+    }
+  ]
+}

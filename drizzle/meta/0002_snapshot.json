@@ -1,0 +1,17 @@
+{
+  "version": "5",
+  "dialect": "mysql",
+  "id": "180b1085-3c34-4265-a83e-0f863a6c32d7",
+  "prevId": "be6563c0-d8d0-4607-91b1-fe4ddfccf20a",
+  "tables": {},
+  "views": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "tables": {},
+    "indexes": {}
+  }
+}
